@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SVT Anaëlle 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fff0f5;--white:#fff;--ink:#2a1020;
+    --pink:#d43a7a;--pink-deep:#b02060;--pink-light:#fce4ef;--pink-pale:#fff7fb;--pink-mid:#f4a0c0;--rose:#f8d0e0;
+    --purple:#8b3ab0;--purple-light:#f0e6f8;--purple-pale:#faf5ff;
+    --teal:#1a9a78;--teal-light:#d0f0e4;--teal-pale:#f0fdf9;
+    --yellow:#fff8d0;--yellow-b:#e8cc50;
+    --muted:#8a6078;--border:#eea8c8;
+    --wbg:#fffafd;--wline:#f0b8d0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Nunito',sans-serif;background:var(--bg);
+    background-image:radial-gradient(circle at 10% 5%,#fce4ef 0%,transparent 30%),
+      radial-gradient(circle at 90% 95%,#d0f0e4 0%,transparent 30%),
+      radial-gradient(circle at 85% 15%,#f0e6f8 0%,transparent 25%);
+    color:var(--ink);font-size:15px;line-height:1.7;padding:28px 20px 80px;max-width:820px;margin:0 auto;}
+
+/* ── HEADER ── */
+.header{text-align:center;padding:40px 20px 32px;margin-bottom:28px;}
+.deco-top{font-size:1.4rem;letter-spacing:8px;margin-bottom:14px;display:block;opacity:.4;}
+.header h1{font-family:‘Pacifico’,cursive;font-size:2.4rem;
+background:linear-gradient(135deg,var(–pink),var(–purple),var(–teal));
+-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+margin-bottom:8px;line-height:1.3;}
+.header-sub{font-size:13px;color:var(–muted);margin-bottom:12px;}
+.name-badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid var(–pink-mid);
+border-radius:50px;padding:10px 28px;margin-top:10px;box-shadow:0 4px 16px rgba(212,58,122,.13);}
+.nv{font-family:‘Pacifico’,cursive;font-size:17px;color:var(–pink-deep);}
+
+/* ── SOMMAIRE ── */
+.sommaire{background:#fff;border:2px solid var(–border);border-radius:20px;padding:22px 26px;margin-bottom:28px;box-shadow:0 4px 20px rgba(212,58,122,.07);}
+.som-title{font-family:‘Pacifico’,cursive;font-size:1.05rem;color:var(–pink);margin-bottom:14px;}
+.som-list{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.som-list li{display:flex;align-items:flex-start;gap:12px;font-size:14px;}
+.ch-dot{width:30px;height:30px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;margin-top:2px;}
+.d1{background:var(–pink);}.d2{background:var(–purple);}.d3{background:var(–teal);}.d4{background:linear-gradient(135deg,var(–pink),var(–purple));}
+.som-text{flex:1;}.som-name{font-weight:800;}.som-exos{font-size:12px;color:var(–muted);}
+.st-done{font-size:11px;font-weight:700;padding:3px 12px;border-radius:20px;background:#e0f5ee;color:#1a7a55;white-space:nowrap;flex-shrink:0;}
+.st-now{font-size:11px;font-weight:700;padding:3px 12px;border-radius:20px;background:var(–pink-light);color:var(–pink-deep);animation:pulse 2s infinite;white-space:nowrap;flex-shrink:0;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.7}}
+
+/* ── CONSIGNE GÉNÉRALE ── */
+.consigne-box{background:#fff;border:2px solid var(–pink-light);border-radius:18px;padding:18px 22px;margin-bottom:32px;}
+.consigne-box p{font-size:14px;color:var(–muted);line-height:1.75;}
+.consigne-box strong{color:var(–pink-deep);}
+.consigne-box ul{margin:8px 0 0 18px;font-size:13px;color:var(–muted);}
+.consigne-box li{margin-bottom:4px;}
+
+/* ── CHAPITRE HEADER ── */
+.ch-header{display:flex;align-items:center;gap:16px;margin:52px 0 22px;}
+.ch-num-big{width:56px;height:56px;border-radius:16px;color:#fff;display:flex;align-items:center;justify-content:center;font-family:‘Pacifico’,cursive;font-size:1.4rem;flex-shrink:0;}
+.bg1{background:linear-gradient(135deg,var(–pink),var(–pink-deep));}
+.bg2{background:linear-gradient(135deg,var(–purple),#6a1a90);}
+.bg3{background:linear-gradient(135deg,var(–teal),#0a6040);}
+.bg4{background:linear-gradient(135deg,var(–pink),var(–purple));}
+.ch-title-block .ch-sub{font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:3px;}
+.t1{color:var(–pink);}.t2{color:var(–purple);}.t3{color:var(–teal);}.t4{color:var(–pink);}
+.ch-title-block h2{font-size:1.3rem;font-weight:900;line-height:1.2;}
+.ch-badge{margin-left:auto;font-size:11px;font-weight:700;padding:5px 14px;border-radius:20px;white-space:nowrap;flex-shrink:0;}
+.b-done{background:#e0f5ee;color:#1a7a55;}.b-now{background:var(–pink-light);color:var(–pink-deep);}
+
+/* ── EXERCICE CARD ── */
+.exo-card{background:#fff;border-radius:20px;margin-bottom:26px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);border:1.5px solid var(–border);}
+.exo-head{padding:15px 22px;display:flex;align-items:center;gap:14px;color:#fff;}
+.eh1{background:linear-gradient(135deg,var(–pink),var(–pink-deep));}
+.eh2{background:linear-gradient(135deg,var(–purple),#6a1a90);}
+.eh3{background:linear-gradient(135deg,var(–teal),#0a6040);}
+.eh4{background:linear-gradient(135deg,var(–pink),var(–purple));}
+.exo-emoji{font-size:1.8rem;}
+.exo-meta{flex:1;}
+.exo-badge{font-size:10px;font-weight:800;letter-spacing:2px;opacity:.85;text-transform:uppercase;}
+.exo-name{font-size:16px;font-weight:800;line-height:1.2;margin-top:2px;}
+.exo-pts{font-size:11px;opacity:.75;margin-top:3px;}
+.exo-body{padding:24px 26px;}
+
+/* ── DOCUMENT ── */
+.doc-wrap{border:2px solid var(–border);border-radius:14px;overflow:hidden;margin-bottom:18px;}
+.doc-head{background:linear-gradient(135deg,var(–pink-pale),var(–purple-pale));padding:10px 16px;display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(–border);}
+.doc-label{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(–pink-deep);}
+.doc-title{font-weight:700;font-size:14px;color:var(–ink);}
+.doc-body{padding:16px 18px;font-size:13.5px;line-height:1.8;background:#fffcfe;}
+.doc-body em{color:var(–muted);}
+.doc-source{font-size:11px;color:var(–muted);font-style:italic;padding:8px 18px 10px;border-top:1px dashed var(–border);background:#fffcfe;}
+
+/* ── GRAPHIQUE SVG-STYLE ── */
+.graph-wrap{border:2px solid var(–border);border-radius:14px;overflow:hidden;margin-bottom:18px;}
+.graph-head{background:linear-gradient(135deg,var(–pink-pale),var(–purple-pale));padding:10px 16px;border-bottom:1.5px solid var(–border);}
+.graph-title{font-weight:700;font-size:14px;color:var(–ink);}
+.graph-body{padding:18px;background:#fffcfe;}
+.graph-body svg{display:block;width:100%;max-width:680px;margin:0 auto;}
+
+/* ── SCHÉMA À COMPLÉTER ── */
+.schema-wrap{border:2px solid var(–border);border-radius:14px;overflow:hidden;margin-bottom:18px;}
+.schema-head{background:linear-gradient(135deg,var(–teal-pale),var(–pink-pale));padding:10px 16px;border-bottom:1.5px solid var(–border);}
+.schema-title{font-weight:700;font-size:14px;color:var(–ink);}
+.schema-body{padding:16px 18px;background:#fffcfe;}
+
+/* ── TABLEAU ── */
+.tableau{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;}
+.tableau th{background:var(–pink-light);padding:9px 14px;text-align:center;font-weight:800;font-size:12px;border:1.5px solid var(–border);}
+.tableau td{padding:9px 14px;border:1.5px solid var(–border);vertical-align:middle;text-align:center;}
+.tableau td.left{text-align:left;}
+.tab-in{width:100%;border:none;outline:none;font-family:‘Nunito’,sans-serif;font-size:13px;font-weight:700;color:var(–pink-deep);background:transparent;text-align:center;cursor:text;padding:2px;}
+.tab-in:focus{background:var(–pink-pale);border-radius:4px;}
+
+/* ── QUESTIONS ── */
+.questions-wrap{margin-top:6px;}
+.question{margin-bottom:20px;}
+.question:last-child{margin-bottom:0;}
+.q-line{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px;}
+.q-num{background:var(–pink);color:#fff;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0;margin-top:2px;}
+.q-num.q2c{background:var(–purple);}
+.q-num.q3c{background:var(–teal);}
+.q-num.q4c{background:linear-gradient(135deg,var(–pink),var(–purple));}
+.q-text{font-size:14.5px;font-weight:700;line-height:1.55;flex:1;}
+.q-text em{font-weight:400;color:var(–muted);font-size:13px;}
+.q-pts{font-size:11px;color:var(–muted);font-weight:600;}
+
+/* ── GUIDE / AIDE ── */
+.aide{background:var(–yellow);border:1.5px solid var(–yellow-b);border-radius:11px;padding:10px 14px;font-size:13px;color:#6a5000;margin:6px 0 10px 34px;}
+.aide::before{content:’💡  ’;}
+.astuce{background:var(–pink-pale);border:1.5px dashed var(–pink-mid);border-radius:11px;padding:10px 14px;font-size:13px;color:var(–muted);margin:6px 0 10px 34px;}
+.astuce::before{content:’🌸 Étapes : ’;}
+
+/* ── ÉCRITURE ── */
+.rlabel{display:flex;align-items:center;gap:6px;font-size:11px;color:var(–pink);font-weight:800;letter-spacing:2px;text-transform:uppercase;margin:8px 0 5px 34px;}
+.rlabel::before{content:‘✏️’;font-size:12px;}
+.write{display:block;width:calc(100% - 34px);margin-left:34px;background:var(–wbg);border:2px solid var(–wline);border-radius:10px;padding:12px 15px;outline:none;font-family:‘Nunito’,sans-serif;font-size:14px;color:var(–ink);line-height:1.95em;
+background-image:repeating-linear-gradient(transparent,transparent calc(1.95em - 1px),var(–wline) calc(1.95em - 1px),var(–wline) 1.95em);
+background-origin:content-box;cursor:text;transition:border-color .2s,box-shadow .2s;resize:vertical;}
+.write:focus{border-color:var(–pink);box-shadow:0 0 0 4px rgba(212,58,122,.1);}
+.write:empty::before{content:attr(data-placeholder);color:var(–pink-mid);font-style:italic;font-size:13px;}
+.s2{min-height:46px;}.s3{min-height:66px;}.m{min-height:90px;}.l{min-height:120px;}.xl{min-height:150px;}
+
+/* ── INLINE BLANK ── */
+.completer{margin:8px 34px 10px;background:var(–pink-pale);border:1.5px solid var(–rose);border-radius:12px;padding:14px 18px;font-size:14px;line-height:2.5em;}
+.blank{border:none;border-bottom:2px solid var(–pink);outline:none;background:transparent;font-family:‘Nunito’,sans-serif;font-size:14px;font-weight:700;color:var(–pink-deep);width:130px;text-align:center;cursor:text;padding:0 4px;}
+.blank.sm{width:80px;}.blank.lg{width:180px;}
+.blank:focus{background:var(–pink-pale);border-radius:4px;}
+
+/* ── LÉGENDE NUMÉROTÉE ── */
+.legende-box{margin:8px 34px 10px;background:var(–pink-pale);border:1.5px dashed var(–pink-mid);border-radius:12px;padding:14px 18px;}
+.legende-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(–pink);margin-bottom:12px;}
+.leg-items{display:flex;flex-direction:column;gap:8px;}
+.leg-item{display:flex;align-items:center;gap:12px;}
+.leg-num{width:24px;height:24px;border-radius:50%;background:var(–pink-mid);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;}
+.leg-blank{flex:1;border:none;border-bottom:1.5px solid var(–wline);outline:none;font-family:‘Nunito’,sans-serif;font-size:13.5px;font-weight:700;color:var(–pink-deep);background:transparent;padding:2px 4px;cursor:text;}
+.leg-blank:focus{background:var(–pink-pale);}
+
+/* ── CHRONO ── */
+.chrono{margin:10px 34px;display:flex;flex-direction:column;gap:0;}
+.c-item{display:flex;align-items:center;gap:14px;padding:6px 0;}
+.c-dot{width:14px;height:14px;border-radius:50%;background:var(–pink-mid);flex-shrink:0;}
+.c-dot.final{background:var(–pink-deep);}
+.c-label{font-size:12.5px;font-weight:700;color:var(–pink-deep);min-width:120px;}
+.c-in{flex:1;border:none;border-bottom:1.5px solid var(–wline);outline:none;font-family:‘Nunito’,sans-serif;font-size:13px;color:var(–ink);background:transparent;padding:2px 6px;cursor:text;}
+.c-in:focus{background:var(–pink-pale);}
+.c-line{width:2px;height:16px;background:var(–rose);margin-left:6px;}
+
+/* ── SEPARATEUR ── */
+.sep{text-align:center;font-size:1.1rem;letter-spacing:10px;color:var(–pink-mid);margin:16px 0 46px;opacity:.4;}
+.qdiv{height:1.5px;background:linear-gradient(to right,var(–pink-light),transparent);margin:18px 0;}
+
+/* ── BRAVO ── */
+.bravo{text-align:center;margin-top:52px;background:linear-gradient(135deg,var(–pink),var(–purple),var(–teal));border-radius:22px;padding:42px 28px;color:#fff;box-shadow:0 8px 32px rgba(212,58,122,.22);}
+.bravo .btop{font-size:2.8rem;margin-bottom:10px;display:block;}
+.bravo h2{font-family:‘Pacifico’,cursive;font-size:1.9rem;margin-bottom:10px;}
+.bravo p{font-size:14px;opacity:.92;line-height:1.8;}
+
+@media print{body{background:#fff;padding:8px;}.exo-card{break-inside:avoid;box-shadow:none;}
+.write{border:1.5px solid #f0a0c0;background:#fff;background-image:repeating-linear-gradient(transparent,transparent calc(1.95em - 1px),#f0a0c0 calc(1.95em - 1px),#f0a0c0 1.95em);}}
+</style>
+
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+
+<div class="header">
+  <span class="deco-top">🌸 🧬 💖 🌿 🌸</span>
+  <h1>SVT — Fiche de révision<br>Seconde</h1>
+  <div class="header-sub">4 chapitres · De la rentrée à aujourd'hui</div>
+  <div class="name-badge">✨ <span class="nv">Anaëlle</span> ✨</div>
+</div>
+
+<!-- ═══ SOMMAIRE ═══ -->
+
+<div class="sommaire">
+  <div class="som-title">📋 Programme de la séance</div>
+  <ul class="som-list">
+    <li><div class="ch-dot d1">1</div>
+      <div class="som-text"><div class="som-name">L'organisme pluricellulaire</div><div class="som-exos">Exo 1 : Analyse de doc · Exo 2 : Schéma à légender · Exo 3 : Raisonnement rédigé</div></div>
+      <span class="st-done">✅ Vu</span></li>
+    <li><div class="ch-dot d2">2</div>
+      <div class="som-text"><div class="som-name">Le métabolisme des cellules</div><div class="som-exos">Exo 4 : Expérience à analyser · Exo 5 : Lecture de graphique · Exo 6 : Équations</div></div>
+      <span class="st-done">✅ Vu</span></li>
+    <li><div class="ch-dot d3">3</div>
+      <div class="som-text"><div class="som-name">La biodiversité & l'évolution</div><div class="som-exos">Exo 7 : Doc sur les pinsons de Darwin · Exo 8 : Étude de cas — résistance aux antibiotiques</div></div>
+      <span class="st-done">✅ Vu</span></li>
+    <li><div class="ch-dot d4">4</div>
+      <div class="som-text"><div class="som-name">La reproduction humaine</div><div class="som-exos">Exo 9 : Schéma appareil reproducteur · Exo 10 : Graphique du cycle · Exo 11 : Cas clinique</div></div>
+      <span class="st-now">🌸 En cours</span></li>
+  </ul>
+</div>
+
+<div class="consigne-box">
+  <p><strong>Comment travailler cette fiche :</strong></p>
+  <ul>
+    <li>Lis toujours le document ou le schéma <strong>avant</strong> de lire les questions.</li>
+    <li>Pour les questions rédigées, fais des <strong>phrases complètes</strong> avec le vocabulaire scientifique.</li>
+    <li>Pour les graphiques : repère d'abord les axes (quoi ? en quelle unité ?), puis décris l'évolution, puis conclus.</li>
+    <li>Chaque exercice indique le nombre de points — gère ton temps en conséquence.</li>
+  </ul>
+</div>
+
+<!-- ══════════════════════════════
+     CHAPITRE 1
+══════════════════════════════ -->
+
+<div class="ch-header">
+  <div class="ch-num-big bg1">1</div>
+  <div class="ch-title-block">
+    <div class="ch-sub t1">Chapitre 1 · Thème 2A</div>
+    <h2>L'organisme pluricellulaire</h2>
+  </div>
+  <span class="ch-badge b-done">✅ Vu en classe</span>
+</div>
+
+<!-- EXO 1 -->
+
+<div class="exo-card">
+  <div class="exo-head eh1">
+    <div class="exo-emoji">📄</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 1</div>
+      <div class="exo-name">Analyse de document — Les neurones</div>
+      <div class="exo-pts">5 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head">
+    <div>
+      <div class="doc-label">Document 1</div>
+      <div class="doc-title">Le neurone : une cellule très spécialisée</div>
+    </div>
+  </div>
+  <div class="doc-body">
+    <p>Le neurone est la cellule de base du système nerveux. Il existe environ <strong>86 milliards de neurones</strong> dans le cerveau humain. Contrairement à la plupart des cellules, le neurone possède une forme très caractéristique : un corps cellulaire (ou soma) contenant le noyau, et de longs prolongements appelés <strong>axones</strong>, qui peuvent mesurer jusqu'à <strong>1 mètre de long</strong> chez l'être humain.</p>
+    <p style="margin-top:8px;">Le neurone transmet des <strong>influx nerveux</strong> (signaux électriques) d'un endroit du corps à un autre. La transmission entre deux neurones se fait au niveau d'une zone de contact appelée <strong>synapse</strong>, grâce à des molécules chimiques : les <strong>neurotransmetteurs</strong>.</p>
+    <p style="margin-top:8px;">Un neurone peut être connecté à plus de <strong>10 000 autres neurones</strong>. Cette organisation complexe est à la base de toutes nos fonctions cognitives : mémoire, langage, émotions, mouvements.</p>
+  </div>
+  <div class="doc-source">D'après Kandel E.R., Principles of Neural Science, 5e édition, 2013.</div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">En te basant sur le document, explique en quoi la <strong>forme</strong> du neurone est adaptée à sa <strong>fonction</strong>. <em>(2 pts)</em></div></div>
+    <div class="aide">Le document cite deux caractéristiques morphologiques particulières. Fais le lien entre chacune et le rôle du neurone.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Le neurone possède … ce qui lui permet de …&#10;De plus, ses … mesurant jusqu'à … lui permettent de …&#10;Ainsi, la forme du neurone est adaptée à sa fonction car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">Qu'est-ce qu'une synapse ? Quel rôle jouent les neurotransmetteurs ? <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Une synapse est … Elle permet de …&#10;Les neurotransmetteurs sont des … qui servent à …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">3</div><div class="q-text">Le neurone est-il une cellule spécialisée ? Justifie en utilisant la définition de la spécialisation cellulaire. <em>(1,5 pt)</em></div></div>
+    <div class="aide">Une cellule spécialisée = sa forme ET son contenu sont adaptés à une fonction précise, différente des autres cellules.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Oui / Non, car … En effet, …&#10;Selon la définition, une cellule spécialisée est … Le neurone répond à cette définition car …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 2 -->
+
+<div class="exo-card">
+  <div class="exo-head eh1">
+    <div class="exo-emoji">🔬</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 2</div>
+      <div class="exo-name">Schéma — Légender une cellule végétale</div>
+      <div class="exo-pts">4 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="schema-wrap">
+  <div class="schema-head"><div class="schema-title">Schéma d'une cellule végétale — numéros à identifier</div></div>
+  <div class="schema-body">
+    <!-- Cellule végétale stylisée en SVG -->
+    <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="max-height:300px;">
+      <!-- Paroi cellulosique (contour épais) -->
+      <rect x="60" y="30" width="340" height="260" rx="18" ry="18" fill="none" stroke="#8b5a2b" stroke-width="10"/>
+      <!-- Membrane plasmique (trait fin) -->
+      <rect x="68" y="38" width="324" height="244" rx="13" ry="13" fill="#f8fff8" stroke="#2aab70" stroke-width="2.5" stroke-dasharray="none"/>
+      <!-- Vacuole centrale (grand rectangle bleuté) -->
+      <rect x="130" y="80" width="200" height="150" rx="12" ry="12" fill="#d0eaf8" stroke="#5ab0d8" stroke-width="2"/>
+      <!-- Cytoplasme visible (couleur vert pâle déjà en bg) -->
+      <!-- Noyau -->
+      <ellipse cx="105" cy="200" rx="32" ry="28" fill="#f8d0e8" stroke="#d43a7a" stroke-width="2.5"/>
+      <ellipse cx="105" cy="200" rx="14" ry="12" fill="#e8a0c8" stroke="#c02060" stroke-width="1.5"/>
+      <!-- Chloroplaste 1 -->
+      <ellipse cx="340" cy="100" rx="28" ry="16" fill="#b8e870" stroke="#4a9020" stroke-width="2"/>
+      <line x1="316" y1="100" x2="364" y2="100" stroke="#4a9020" stroke-width="1.5"/>
+      <!-- Chloroplaste 2 -->
+      <ellipse cx="330" cy="230" rx="26" ry="14" fill="#b8e870" stroke="#4a9020" stroke-width="2"/>
+      <line x1="306" y1="230" x2="354" y2="230" stroke="#4a9020" stroke-width="1.5"/>
+      <!-- Mitochondrie -->
+      <ellipse cx="90" cy="100" rx="20" ry="10" fill="#ffd0a0" stroke="#e07020" stroke-width="2"/>
+
+      <!-- Flèches et numéros -->
+      <!-- 1 → Paroi -->
+      <line x1="58" y1="25" x2="80" y2="38" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="30" y="22" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">①</text>
+      <!-- 2 → Membrane -->
+      <line x1="440" y1="50" x2="395" y2="60" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="442" y="48" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">②</text>
+      <!-- 3 → Vacuole -->
+      <line x1="230" y1="15" x2="230" y2="76" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="218" y="12" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">③</text>
+      <!-- 4 → Noyau -->
+      <line x1="28" y1="210" x2="70" y2="205" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="10" y="213" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">④</text>
+      <!-- 5 → Chloroplaste -->
+      <line x1="430" y1="100" x2="372" y2="100" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="432" y="103" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">⑤</text>
+      <!-- 6 → Mitochondrie -->
+      <line x1="38" y1="82" x2="68" y2="96" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="18" y="80" font-size="15" font-weight="800" fill="#d43a7a" font-family="Nunito">⑥</text>
+
+      <defs>
+        <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+          <path d="M0,0 L0,6 L8,3 z" fill="#d43a7a"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">Légende le schéma en identifiant les structures numérotées ① à ⑥. <em>(3 pts — 0,5 pt par structure)</em></div></div>
+    <div class="legende-box">
+      <div class="legende-title">✏️ Légende du schéma</div>
+      <div class="leg-items">
+        <div class="leg-item"><div class="leg-num">①</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">②</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">③</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">④</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">⑤</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">⑥</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+      </div>
+    </div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">Parmi ces 6 structures, laquelle (ou lesquelles) est absente d'une cellule <strong>animale</strong> ? Justifie. <em>(1 pt)</em></div></div>
+    <div class="rlabel">Réponse</div>
+    <div class="write s3" contenteditable="true" data-placeholder="Les structures absentes d'une cellule animale sont … car …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 3 -->
+
+<div class="exo-card">
+  <div class="exo-head eh1">
+    <div class="exo-emoji">✍️</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 3</div>
+      <div class="exo-name">Raisonnement — Les niveaux d'organisation</div>
+      <div class="exo-pts">3 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document 2</div><div class="doc-title">Observation d'une biopsie musculaire</div></div></div>
+  <div class="doc-body">
+    <p>Lors d'une biopsie du mollet d'un patient sportif, les médecins observent au microscope de nombreuses cellules allongées, fusiformes, remplies de filaments contractiles et de mitochondries. Ces cellules sont regroupées en faisceaux parallèles. L'ensemble de ces faisceaux forme le muscle soléaire, lui-même faisant partie de l'appareil locomoteur.</p>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">À partir du document, identifie les <strong>4 niveaux d'organisation</strong> présents. Classe-les du plus simple au plus complexe. <em>(2 pts)</em></div></div>
+    <div class="astuce">Repère dans le texte ce qui correspond à chaque niveau : cellule → tissu → organe → appareil.</div>
+    <div class="rlabel">Réponse</div>
+    <div class="write m" contenteditable="true" data-placeholder="Niveau 1 (le plus simple) : … → Il s'agit de … décrit dans le doc comme …&#10;Niveau 2 : … → Il s'agit de … décrit comme …&#10;Niveau 3 : … → Il s'agit de …&#10;Niveau 4 (le plus complexe) : …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">Explique pourquoi la cellule musculaire observée est dite « spécialisée ». Appuie-toi sur des éléments précis du document. <em>(1 pt)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="La cellule musculaire est spécialisée car … En effet, le document indique qu'elle possède … ce qui lui permet de …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     CHAPITRE 2
+══════════════════════════════ -->
+
+<div class="sep">🌸 🌸 🌸</div>
+<div class="ch-header">
+  <div class="ch-num-big bg2">2</div>
+  <div class="ch-title-block">
+    <div class="ch-sub t2">Chapitre 2 · Thème 2A</div>
+    <h2>Le métabolisme des cellules</h2>
+  </div>
+  <span class="ch-badge b-done">✅ Vu en classe</span>
+</div>
+
+<!-- EXO 4 -->
+
+<div class="exo-card">
+  <div class="exo-head eh2">
+    <div class="exo-emoji">🧪</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 4</div>
+      <div class="exo-name">Expérience — La respiration de la levure</div>
+      <div class="exo-pts">6 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document 3 — Protocole expérimental</div><div class="doc-title">Étude de la respiration de Saccharomyces cerevisiae (levure de boulanger)</div></div></div>
+  <div class="doc-body">
+    <p>On prépare deux erlenmeyers identiques contenant chacun une solution de glucose et de levures vivantes :</p>
+    <p style="margin-top:8px;">• <strong>Flacon A (aérobie)</strong> : un courant d'air est insufflé en continu dans la solution — les levures ont accès à l'O₂.</p>
+    <p>• <strong>Flacon B (anaérobie)</strong> : le flacon est hermétiquement fermé et purgé à l'azote — pas d'O₂ disponible.</p>
+    <p style="margin-top:8px;">Après 2 heures, on mesure dans chaque flacon :</p>
+    <p>• la quantité de glucose consommée (en mmol)</p>
+    <p>• la quantité de CO₂ produite (en mmol)</p>
+    <p>• la quantité d'éthanol produite (en mmol)</p>
+  </div>
+</div>
+
+<div class="doc-wrap" style="margin-bottom:18px;">
+  <div class="doc-head"><div><div class="doc-label">Document 4 — Résultats</div><div class="doc-title">Mesures après 2 heures</div></div></div>
+  <div class="doc-body" style="padding:12px 18px;">
+    <table class="tableau">
+      <tr>
+        <th>Flacon</th>
+        <th>Glucose consommé (mmol)</th>
+        <th>CO₂ produit (mmol)</th>
+        <th>Éthanol produit (mmol)</th>
+        <th>O₂ consommé (mmol)</th>
+      </tr>
+      <tr>
+        <td class="left"><strong>A — Aérobie</strong></td>
+        <td>2,5</td>
+        <td>15</td>
+        <td>0</td>
+        <td>15</td>
+      </tr>
+      <tr>
+        <td class="left"><strong>B — Anaérobie</strong></td>
+        <td>10</td>
+        <td>20</td>
+        <td>20</td>
+        <td>0</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">Dans le flacon A, quel phénomène métabolique se produit ? Écris l'équation simplifiée de cette réaction. <em>(1,5 pt)</em></div></div>
+    <div class="aide">Dans le flacon A, les levures ont accès à l'O₂ → elles respirent. La réaction de respiration consomme glucose + O₂ et produit CO₂ + H₂O + énergie.</div>
+    <div class="rlabel">Réponse</div>
+    <div class="write m" contenteditable="true" data-placeholder="Dans le flacon A, les levures réalisent la … cellulaire car elles ont accès à …&#10;Équation : … + … → … + … + …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">Dans le flacon B, un autre phénomène se produit : la <strong>fermentation alcoolique</strong>. À partir des résultats, décris ce que ce phénomène consomme et produit. <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Réponse</div>
+    <div class="write m" contenteditable="true" data-placeholder="Dans le flacon B, la fermentation consomme … et produit … et …&#10;Contrairement à la respiration, elle ne nécessite pas de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">3</div><div class="q-text">Compare la quantité de glucose consommée dans les deux flacons. Que peux-tu en conclure sur l'efficacité de la respiration par rapport à la fermentation ? <em>(2 pts)</em></div></div>
+    <div class="astuce">Compare les chiffres : combien de glucose est consommé pour combien de CO₂ produit dans chaque flacon ? Lequel est le plus "efficace" (produit le plus d'énergie avec le moins de glucose) ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Dans le flacon A, … mmol de glucose sont consommés pour … mmol de CO₂ produits.&#10;Dans le flacon B, … mmol de glucose sont consommés pour … mmol de CO₂.&#10;La respiration est donc … fois plus efficace que la fermentation, car …&#10;Cela signifie que pour produire la même quantité d'énergie, la fermentation doit consommer … de glucose."></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">4</div><div class="q-text">Quel est l'intérêt de cette expérience pour la boulangerie ? <em>(1 pt — question de culture scientifique)</em></div></div>
+    <div class="aide">La levure de boulanger est utilisée pour faire lever le pain. Quel gaz produit par la fermentation fait lever la pâte ?</div>
+    <div class="rlabel">Réponse</div>
+    <div class="write s3" contenteditable="true" data-placeholder="En boulangerie, la levure effectue la fermentation car … Le … produit permet de …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 5 -->
+
+<div class="exo-card">
+  <div class="exo-head eh2">
+    <div class="exo-emoji">📈</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 5</div>
+      <div class="exo-name">Graphique — Photosynthèse en fonction de la lumière</div>
+      <div class="exo-pts">5 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="graph-wrap">
+  <div class="graph-head"><div class="graph-title">Production nette de O₂ (μmol·h⁻¹) en fonction de l'intensité lumineuse (klux) — Feuille d'épinard</div></div>
+  <div class="graph-body">
+    <svg viewBox="0 0 580 300" xmlns="http://www.w3.org/2000/svg">
+      <!-- fond -->
+      <rect width="580" height="300" fill="#fffcfe"/>
+      <!-- zone graphique -->
+      <rect x="70" y="20" width="480" height="240" fill="#f8fff8" stroke="#ddd" stroke-width="1"/>
+      <!-- grille horizontale -->
+      <line x1="70" y1="140" x2="550" y2="140" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="70" y1="80" x2="550" y2="80" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="70" y1="200" x2="550" y2="200" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="70" y1="260" x2="550" y2="260" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <!-- grille verticale -->
+      <line x1="166" y1="20" x2="166" y2="260" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="262" y1="20" x2="262" y2="260" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="358" y1="20" x2="358" y2="260" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="454" y1="20" x2="454" y2="260" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3"/>
+      <!-- axe X -->
+      <line x1="70" y1="260" x2="555" y2="260" stroke="#444" stroke-width="2" marker-end="url(#arr2)"/>
+      <!-- axe Y -->
+      <line x1="70" y1="265" x2="70" y2="15" stroke="#444" stroke-width="2" marker-end="url(#arr2)"/>
+      <!-- ligne zéro (y=140 = 0) -->
+      <line x1="70" y1="140" x2="550" y2="140" stroke="#888" stroke-width="1.5"/>
+
+      <!-- Courbe photosynthèse (sigmoïde) -->
+      <!-- Points: 0→-60μmol (=200px), 0.5→-30(=170), 1→0(=140), 2→+40(=100), 3→+70(=70), 4→+80(=60), 5→+80(=60) en px -->
+      <!-- x: 0=70, 1klux=166, 2=262, 3=358, 4=454, 5=550 (96px/klux) -->
+      <polyline points="70,200 118,170 166,140 262,100 358,70 454,58 550,56"
+        fill="none" stroke="#2aab70" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Points sur la courbe -->
+      <circle cx="70" cy="200" r="5" fill="#2aab70"/>
+      <circle cx="118" cy="170" r="5" fill="#2aab70"/>
+      <circle cx="166" cy="140" r="5" fill="#2aab70"/>
+      <circle cx="262" cy="100" r="5" fill="#2aab70"/>
+      <circle cx="358" cy="70" r="5" fill="#2aab70"/>
+      <circle cx="454" cy="58" r="5" fill="#2aab70"/>
+      <circle cx="550" cy="56" r="5" fill="#2aab70"/>
+
+      <!-- Point compensation lumineuse -->
+      <line x1="166" y1="20" x2="166" y2="260" stroke="#e05050" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="160" y="16" font-size="10" fill="#e05050" font-family="Nunito" font-weight="700">Point de compensation</text>
+
+      <!-- Labels axe X -->
+      <text x="68" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">0</text>
+      <text x="166" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">1</text>
+      <text x="262" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">2</text>
+      <text x="358" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">3</text>
+      <text x="454" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">4</text>
+      <text x="550" y="276" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">5</text>
+      <text x="305" y="295" font-size="12" fill="#333" font-family="Nunito" text-anchor="middle" font-weight="700">Intensité lumineuse (klux)</text>
+
+      <!-- Labels axe Y -->
+      <text x="62" y="265" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">−60</text>
+      <text x="62" y="205" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">−30</text>
+      <text x="62" y="145" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">0</text>
+      <text x="62" y="105" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">+40</text>
+      <text x="62" y="75" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">+70</text>
+      <text x="62" y="62" font-size="11" fill="#555" font-family="Nunito" text-anchor="end">+80</text>
+      <text x="14" y="160" font-size="11" fill="#333" font-family="Nunito" font-weight="700" transform="rotate(-90,14,160)">Production O₂ (μmol·h⁻¹)</text>
+
+      <!-- Légende -->
+      <line x1="380" y1="240" x2="410" y2="240" stroke="#2aab70" stroke-width="3"/>
+      <circle cx="395" cy="240" r="4" fill="#2aab70"/>
+      <text x="415" y="244" font-size="11" fill="#2aab70" font-family="Nunito" font-weight="700">Feuille d'épinard</text>
+
+      <defs>
+        <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+          <path d="M0,0 L0,6 L8,3 z" fill="#444"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">Quand l'intensité lumineuse est nulle (0 klux), la production d'O₂ est de −60 μmol·h⁻¹. Que se passe-t-il ? Quel phénomène est seul actif ? <em>(1 pt)</em></div></div>
+    <div class="aide">Si la production d'O₂ est négative, cela signifie que la plante consomme de l'O₂. Quel phénomène consomme de l'O₂ ?</div>
+    <div class="rlabel">Réponse</div>
+    <div class="write s3" contenteditable="true" data-placeholder="Quand l'intensité lumineuse est nulle, la plante … Seul le phénomène de … est actif, car … "></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">À 1 klux, la production nette d'O₂ est nulle. Comment s'appelle ce seuil ? Que se passe-t-il exactement à ce stade dans la cellule végétale ? <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Ce seuil s'appelle le … À 1 klux, la photosynthèse produit exactement autant d'O₂ que … consomme. Donc …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">3</div><div class="q-text">Décris l'évolution de la production d'O₂ lorsque l'intensité lumineuse augmente de 0 à 5 klux. Identifie deux phases distinctes dans cette évolution. <em>(2 pts)</em></div></div>
+    <div class="astuce">Phase 1 = entre 0 et ~3 klux. Phase 2 = au-delà de 3-4 klux. Décris ce que tu observes pour chaque phase.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Phase 1 (0 à … klux) : La production d'O₂ … de … à … μmol·h⁻¹. Cela s'explique par …&#10;Phase 2 (au-delà de … klux) : La production d'O₂ … et se stabilise à … μmol·h⁻¹. Cela suggère que …&#10;Conclusion : la photosynthèse dépend de …, mais seulement jusqu'à un certain …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 6 -->
+
+<div class="exo-card">
+  <div class="exo-head eh2">
+    <div class="exo-emoji">🏃</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 6</div>
+      <div class="exo-name">Synthèse de documents — Sport, muscles et métabolisme</div>
+      <div class="exo-pts">8 points — Exercice de synthèse multi-documents</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document A</div><div class="doc-title">Consommation d'O₂ au cours d'un effort physique</div></div></div>
+  <div class="doc-body">
+    <p>Lors d'un effort musculaire, la consommation d'O₂ par les muscles augmente considérablement. Chez un sportif au repos, les muscles consomment environ <strong>0,3 L d'O₂ par minute</strong>. Lors d'un sprint maximal, cette consommation peut atteindre <strong>4 à 6 L par minute</strong>.</p>
+    <p style="margin-top:8px;">Cependant, lors d'un effort très intense et bref (sprint de 100 m), les muscles peuvent manquer d'O₂ car le système cardio-respiratoire ne peut pas l'apporter assez vite. Les cellules musculaires fonctionnent alors <strong>sans O₂</strong> pendant quelques secondes.</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document B</div><div class="doc-title">La "dette d'oxygène" et l'acide lactique</div></div></div>
+  <div class="doc-body">
+    <p>Lors d'un effort anaérobie (sans O₂), les cellules musculaires réalisent une <strong>fermentation lactique</strong> : le glucose est dégradé en <strong>acide lactique</strong> (lactate) en produisant un peu d'énergie. Cette voie est beaucoup moins efficace que la respiration.</p>
+    <p style="margin-top:8px;">L'accumulation d'acide lactique dans les muscles est la principale cause des <strong>crampes et de la fatigue musculaire</strong> lors des efforts intenses. Après l'effort, la respiration reste accélérée pour permettre l'élimination du lactate : c'est la "dette d'oxygène".</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document C — Données expérimentales</div><div class="doc-title">Analyse du sang d'un coureur de 400 m avant, pendant et après la course</div></div></div>
+  <div class="doc-body" style="padding:12px 18px;">
+    <table class="tableau">
+      <tr>
+        <th>Moment</th>
+        <th>Taux de glucose sanguin (g/L)</th>
+        <th>Taux de lactate (mmol/L)</th>
+        <th>Taux de CO₂ expiré (L/min)</th>
+      </tr>
+      <tr><td class="left">Au repos (avant)</td><td>1,0</td><td>1,2</td><td>0,3</td></tr>
+      <tr><td class="left">Pendant la course (200 m)</td><td>0,7</td><td>8,4</td><td>2,8</td></tr>
+      <tr><td class="left">Immédiatement après</td><td>0,6</td><td>14,2</td><td>3,5</td></tr>
+      <tr><td class="left">10 min après</td><td>0,9</td><td>3,8</td><td>1,2</td></tr>
+    </table>
+  </div>
+  <div class="doc-source">D'après Maughan R.J., Biochemistry of Exercise, 2000.</div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q2c">1</div><div class="q-text">À partir du document A, explique pourquoi la consommation d'O₂ augmente lors d'un effort physique. Quel phénomène cellulaire est responsable ? <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Lors d'un effort physique, les muscles ont besoin de … pour se contracter. Pour produire cette énergie, les cellules musculaires réalisent la … qui consomme de l'O₂. Plus l'effort est intense, plus les cellules ont besoin d'énergie, donc …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q2c">2</div><div class="q-text">À partir des documents A et B, explique ce qui se passe dans les cellules musculaires lors d'un sprint très intense, quand l'O₂ manque. Quel phénomène remplace la respiration ? <em>(2 pts)</em></div></div>
+    <div class="aide">Le document A parle de fonctionnement "sans O₂", le document B nomme ce phénomène et indique ce qu'il produit.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Lors d'un sprint intense, les muscles manquent d'O₂ car …&#10;Dans ce cas, les cellules musculaires ne peuvent pas réaliser la … et réalisent à la place la …&#10;Ce phénomène produit de … (ce qui explique les crampes) et un peu d'…&#10;Cette voie est moins efficace car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q2c">3</div><div class="q-text">Analyse le tableau du document C. Décris l'évolution du taux de lactate au cours du temps. Mets-la en relation avec les phénomènes décrits dans les documents A et B. <em>(2,5 pts)</em></div></div>
+    <div class="astuce">Étape 1 : décris l'évolution du lactate (valeurs). Étape 2 : explique l'augmentation (quel phénomène la produit ?). Étape 3 : explique la diminution après 10 min (quel phénomène l'élimine ?).</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write xl" contenteditable="true" data-placeholder="Le taux de lactate passe de … mmol/L au repos à … mmol/L pendant la course, puis … après l'effort, pour redescendre à … mmol/L 10 minutes après.&#10;L'augmentation du lactate s'explique par … (doc B). En effet, lors de l'effort intense, les cellules musculaires réalisent …&#10;La diminution après l'effort s'explique par … : la respiration, revenue à la normale, permet d'éliminer … C'est ce qu'on appelle …&#10;On constate aussi que le glucose sanguin … ce qui confirme que …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q2c">4</div><div class="q-text">À partir de l'ensemble des documents, indique quel type d'effort (bref et intense, ou prolongé et modéré) sollicite principalement la respiration cellulaire, et lequel sollicite la fermentation. Justifie. <em>(2 pts)</em></div></div>
+    <div class="rlabel">Bilan rédigé</div>
+    <div class="write l" contenteditable="true" data-placeholder="L'effort prolongé et modéré (ex : footing) sollicite principalement la … car les muscles ont suffisamment d'O₂ disponible grâce à …&#10;L'effort bref et intense (ex : sprint) sollicite la … car …&#10;En conclusion, le type de métabolisme utilisé dépend de …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     CHAPITRE 3
+══════════════════════════════ -->
+
+<div class="sep">🌸 🌸 🌸</div>
+<div class="ch-header">
+  <div class="ch-num-big bg3">3</div>
+  <div class="ch-title-block">
+    <div class="ch-sub t3">Chapitre 3 · Thème 2B</div>
+    <h2>La biodiversité & les mécanismes de l'évolution</h2>
+  </div>
+  <span class="ch-badge b-done">✅ Vu en classe</span>
+</div>
+
+<!-- EXO 7 -->
+
+<div class="exo-card">
+  <div class="exo-head eh3">
+    <div class="exo-emoji">🐦</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 7</div>
+      <div class="exo-name">Document — Les pinsons des Galápagos et la sélection naturelle</div>
+      <div class="exo-pts">7 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document 5</div><div class="doc-title">Darwin et les pinsons des Galápagos</div></div></div>
+  <div class="doc-body">
+    <p>Lors de son voyage à bord du HMS Beagle en 1835, Charles Darwin observe sur les îles Galápagos (Pacifique) une grande diversité de pinsons. Il recense 14 espèces différentes, toutes descendant d'un ancêtre commun arrivé du continent sud-américain. La caractéristique la plus frappante est la diversité de leurs <strong>becs</strong> : certains sont fins et pointus, d'autres épais et robustes, d'autres encore en forme de perroquet.</p>
+    <p style="margin-top:8px;">Des études montrent que chaque type de bec est parfaitement adapté à un régime alimentaire particulier :</p>
+    <p>• <strong>Bec fin et pointu</strong> → capture d'insectes dans les fissures de l'écorce</p>
+    <p>• <strong>Bec épais et conique</strong> → concassage de grosses graines dures</p>
+    <p>• <strong>Bec crochu (en forme de perroquet)</strong> → arrachage de fleurs de cactus</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document 6 — Étude expérimentale (Grant, 1977)</div><div class="doc-title">Sécheresse de 1977 sur l'île Daphne Major</div></div></div>
+  <div class="doc-body">
+    <p>En 1977, une sécheresse sévère frappe l'île Daphne Major. Les petites graines molles, habituellement abondantes, disparaissent presque totalement. Seules subsistent des graines <strong>grandes et très dures</strong>. Le biologiste Peter Grant observe alors :</p>
+    <p style="margin-top:8px;">• Avant la sécheresse : la taille moyenne du bec de <em>Geospiza fortis</em> (un pinson) est de <strong>9,42 mm</strong></p>
+    <p>• Après la sécheresse (1978) : la taille moyenne du bec des survivants est de <strong>9,96 mm</strong></p>
+    <p>• Les individus à petit bec ont un taux de mortalité <strong>3 fois plus élevé</strong> que ceux à grand bec pendant la sécheresse</p>
+    <p>• Le nombre total de <em>G. fortis</em> passe de <strong>1 200 individus à 180</strong> entre 1976 et 1977</p>
+  </div>
+  <div class="doc-source">D'après Grant P.R., Ecology and Evolution of Darwin's Finches, Princeton University Press, 1986.</div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num">1</div><div class="q-text">Explique pourquoi les 14 espèces de pinsons constituent un exemple de biodiversité. Distingue biodiversité interspécifique et intraspécifique. <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Les 14 espèces de pinsons constituent un exemple de biodiversité car …&#10;La biodiversité interspécifique correspond à … On la retrouve ici dans …&#10;La biodiversité intraspécifique correspond à … On peut imaginer qu'elle existe aussi au sein de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">2</div><div class="q-text">À partir du document 5, explique comment le type de bec d'un pinson peut constituer un <strong>avantage sélectif</strong> dans un milieu donné. Illustre avec un exemple précis. <em>(2 pts)</em></div></div>
+    <div class="aide">Un avantage sélectif = une caractéristique qui améliore les chances de survie et de reproduction dans un environnement précis. Prends un type de bec du doc et montre son avantage sur l'île.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Dans un milieu riche en grosses graines dures, un pinson à bec … est avantagé car …&#10;À l'inverse, un pinson à bec … serait désavantagé dans ce même milieu car …&#10;La forme du bec constitue donc un avantage sélectif car elle détermine …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">3</div><div class="q-text">À partir du document 6, montre que la sécheresse de 1977 est un exemple de <strong>sélection naturelle</strong>. Utilise les données chiffrées pour justifier. <em>(2,5 pts)</em></div></div>
+    <div class="astuce">Structure ta réponse : (a) Quelle est la variation initiale ? (b) Quel est le changement du milieu ? (c) Quels individus sont sélectionnés ? Utilise les données chiffrées du doc 6.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write xl" contenteditable="true" data-placeholder="La sécheresse de 1977 est un exemple de sélection naturelle car :&#10;(a) Variation initiale : dans la population de G. fortis, il existait des individus à bec de tailles variables (petits becs et grands becs).&#10;(b) Changement du milieu : la sécheresse a fait disparaître les petites graines molles, ne laissant que des …&#10;(c) Sélection : les individus à … bec sont avantagés car ils peuvent … → leur taux de mortalité est … fois moins élevé. Ils survivent et se reproduisent davantage.&#10;Résultat : la taille moyenne du bec passe de … mm à … mm, ce qui montre que les individus à grand bec ont été sélectionnés.&#10;Conclusion : c'est de la sélection naturelle car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num">4</div><div class="q-text">Si la sécheresse dure plusieurs générations et que seuls les pinsons à grand bec se reproduisent, quelle conséquence peut-on prévoir sur la <strong>population</strong> ? <em>(1 pt)</em></div></div>
+    <div class="rlabel">Réponse</div>
+    <div class="write s3" contenteditable="true" data-placeholder="Si seuls les pinsons à grand bec se reproduisent sur plusieurs générations, alors …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 8 -->
+
+<div class="exo-card">
+  <div class="exo-head eh3">
+    <div class="exo-emoji">🦠</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 8</div>
+      <div class="exo-name">Étude de cas — La résistance des bactéries aux antibiotiques</div>
+      <div class="exo-pts">8 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document A</div><div class="doc-title">Les antibiotiques et leurs limites</div></div></div>
+  <div class="doc-body">
+    <p>Les antibiotiques sont des molécules utilisées pour traiter les infections bactériennes. Ils agissent en bloquant des mécanismes vitaux de la bactérie (synthèse de la paroi, de l'ADN, etc.), ce qui entraîne sa mort. Depuis leur découverte en 1928 par Fleming, les antibiotiques ont sauvé des millions de vies.</p>
+    <p style="margin-top:8px;">Cependant, depuis plusieurs décennies, des souches de bactéries sont devenues <strong>résistantes</strong> à certains antibiotiques : l'antibiotique n'a plus d'effet sur elles. L'OMS considère la résistance aux antibiotiques comme l'une des plus grandes menaces pour la santé mondiale. En Europe, environ <strong>35 000 personnes meurent chaque année</strong> d'infections dues à des bactéries résistantes.</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document B — Expérience</div><div class="doc-title">Évolution d'une population de bactéries en présence d'antibiotique</div></div></div>
+  <div class="doc-body">
+    <p>On cultive une population initiale de 10 millions de bactéries <em>E. coli</em> dans une boîte de Petri. Parmi elles, <strong>une bactérie sur 10 millions porte une mutation spontanée</strong> lui conférant une résistance à la pénicilline (elle produit une enzyme qui détruit l'antibiotique).</p>
+    <p style="margin-top:8px;">On ajoute de la pénicilline dans la boîte. Après 48 heures, on observe :</p>
+    <p>• Quasi-totalité des bactéries non-résistantes : <strong>mortes</strong></p>
+    <p>• La bactérie résistante (et ses descendantes) : <strong>toujours vivante et en train de se reproduire</strong></p>
+    <p style="margin-top:8px;">Après 3 jours supplémentaires, la boîte contient des millions de bactéries — <strong>toutes résistantes</strong> à la pénicilline.</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document C — Données OMS</div><div class="doc-title">Facteurs qui favorisent l'apparition de bactéries résistantes</div></div></div>
+  <div class="doc-body">
+    <p>Selon l'OMS, les pratiques suivantes accélèrent le développement de la résistance :</p>
+    <p>• <strong>Usage excessif et inapproprié des antibiotiques</strong> chez l'humain (traiter des infections virales avec des antibiotiques, ne pas terminer le traitement prescrit)</p>
+    <p>• <strong>Usage agricole massif</strong> : 70 % des antibiotiques mondiaux sont utilisés dans l'élevage intensif pour accélérer la croissance des animaux et prévenir les maladies</p>
+    <p>• <strong>Transmission entre individus</strong> : les bactéries résistantes se transmettent de personne à personne, notamment dans les hôpitaux</p>
+    <p style="margin-top:8px;">Solution préconisée : utiliser les antibiotiques uniquement quand nécessaire, finir systématiquement son traitement, développer de nouveaux antibiotiques.</p>
+  </div>
+  <div class="doc-source">D'après OMS, Antimicrobial resistance global report on surveillance, 2021.</div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q3c">1</div><div class="q-text">À partir du document B, identifie les éléments caractéristiques d'un mécanisme de <strong>sélection naturelle</strong>. Tu structureras ta réponse en 4 étapes : variation initiale / changement du milieu / individus sélectionnés / résultat. <em>(3 pts)</em></div></div>
+    <div class="astuce">C'est le même raisonnement qu'avec les papillons — applique-le ici aux bactéries. L'antibiotique joue le rôle du "changement de milieu".</div>
+    <div class="rlabel">Réponse structurée</div>
+    <div class="write xl" contenteditable="true" data-placeholder="(1) Variation initiale : dans la population de 10 millions de bactéries, il existe une variation : une bactérie sur … possède une … qui lui confère une …&#10;(2) Changement du milieu : l'ajout de … constitue le facteur de sélection (comme la sécheresse pour les pinsons).&#10;(3) Individus sélectionnés : les bactéries … meurent car … Les bactéries … survivent car elles produisent …&#10;(4) Résultat : après quelques jours, toute la population est … Cette évolution rapide s'explique par … (les bactéries se reproduisent très vite).&#10;Conclusion : c'est bien de la sélection naturelle car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q3c">2</div><div class="q-text">La résistance à la pénicilline existait-elle avant l'utilisation de l'antibiotique ? Justifie à partir du document B. Quelle est la différence avec l'idée "les bactéries se sont adaptées à l'antibiotique" ? <em>(2 pts)</em></div></div>
+    <div class="aide">L'idée reçue à corriger : "les bactéries ont muté à cause de l'antibiotique". La réalité : la mutation existait avant. L'antibiotique n'a pas créé la résistance — il a sélectionné les bactéries qui l'avaient déjà.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Oui, la résistance existait avant l'utilisation de l'antibiotique. Le document B indique qu'une bactérie sur 10 millions portait déjà une … spontanée avant l'ajout de pénicilline.&#10;L'antibiotique n'a pas créé la résistance : il a … les bactéries qui l'avaient déjà.&#10;L'idée 'les bactéries se sont adaptées' est incorrecte car elle suggère que les bactéries auraient … en réponse à l'antibiotique. En réalité, …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q3c">3</div><div class="q-text">À partir du document C, explique pourquoi ne pas terminer son traitement antibiotique favorise l'apparition de bactéries résistantes. <em>(2 pts)</em></div></div>
+    <div class="aide">Imagine ce qui se passe si tu arrêtes l'antibiotique trop tôt : quelles bactéries ont déjà été tuées ? Lesquelles sont peut-être encore vivantes ? En appliquant la logique de la sélection naturelle…</div>
+    <div class="rlabel">Raisonnement rédigé</div>
+    <div class="write l" contenteditable="true" data-placeholder="Si on arrête son traitement trop tôt, les bactéries les plus … ont déjà été tuées en premier. Mais les bactéries légèrement … peuvent encore être vivantes.&#10;Ces survivantes vont alors se reproduire et …&#10;Ainsi, interrompre le traitement revient à faire une 'sélection' des bactéries les plus résistantes, ce qui …&#10;C'est pourquoi il est essentiel de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q3c">4</div><div class="q-text">En t'appuyant sur l'ensemble des documents, explique en quoi la résistance aux antibiotiques est un exemple actuel et concret d'évolution par sélection naturelle. <em>(1 pt — synthèse)</em></div></div>
+    <div class="rlabel">Synthèse</div>
+    <div class="write m" contenteditable="true" data-placeholder="La résistance aux antibiotiques est un exemple d'évolution par sélection naturelle car … En effet, comme l'illustrent les documents A et B, …&#10;Cet exemple est particulièrement frappant car l'évolution y est visible en … jours, alors que l'évolution des espèces prend normalement …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     CHAPITRE 4
+══════════════════════════════ -->
+
+<div class="sep">🌸 🌸 🌸</div>
+<div class="ch-header">
+  <div class="ch-num-big bg4">4</div>
+  <div class="ch-title-block">
+    <div class="ch-sub t4">Chapitre 4 · Thème 1B — En cours 🌸</div>
+    <h2>La reproduction humaine</h2>
+  </div>
+  <span class="ch-badge b-now">🌸 En cours !</span>
+</div>
+
+<!-- EXO 9 -->
+
+<div class="exo-card">
+  <div class="exo-head eh4">
+    <div class="exo-emoji">🔬</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 9</div>
+      <div class="exo-name">Schéma — Appareil reproducteur féminin</div>
+      <div class="exo-pts">4 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="schema-wrap">
+  <div class="schema-head"><div class="schema-title">Coupe frontale schématique de l'appareil reproducteur féminin — légendes ① à ⑦</div></div>
+  <div class="schema-body">
+    <svg viewBox="0 0 540 340" xmlns="http://www.w3.org/2000/svg" style="max-height:320px;">
+      <!-- Utérus -->
+      <path d="M200,120 Q185,90 190,70 Q200,50 240,45 Q280,50 290,70 Q295,90 280,120 Q270,150 240,165 Q210,150 200,120Z" fill="#fce0ee" stroke="#d43a7a" stroke-width="2.5"/>
+      <!-- Endomètre (intérieur) -->
+      <path d="M210,120 Q198,95 202,78 Q210,62 240,58 Q270,62 278,78 Q282,95 270,120 Q262,142 240,153 Q218,142 210,120Z" fill="#f8b8d8" stroke="#c02060" stroke-width="1.5"/>
+      <!-- Trompe gauche -->
+      <path d="M200,100 Q170,85 155,75 Q140,65 128,58" fill="none" stroke="#d43a7a" stroke-width="3" stroke-linecap="round"/>
+      <!-- Pavillons gauche (franges) -->
+      <path d="M128,58 Q118,50 110,55 M128,58 Q120,45 115,48 M128,58 Q122,52 112,60" fill="none" stroke="#d43a7a" stroke-width="2" stroke-linecap="round"/>
+      <!-- Ovaire gauche -->
+      <ellipse cx="105" cy="75" rx="22" ry="14" fill="#ffd0e8" stroke="#d43a7a" stroke-width="2"/>
+      <!-- Trompe droite -->
+      <path d="M280,100 Q310,85 325,75 Q340,65 352,58" fill="none" stroke="#d43a7a" stroke-width="3" stroke-linecap="round"/>
+      <!-- Pavillons droite (franges) -->
+      <path d="M352,58 Q362,50 370,55 M352,58 Q360,45 365,48 M352,58 Q358,52 368,60" fill="none" stroke="#d43a7a" stroke-width="2" stroke-linecap="round"/>
+      <!-- Ovaire droit -->
+      <ellipse cx="392" cy="75" rx="22" ry="14" fill="#ffd0e8" stroke="#d43a7a" stroke-width="2"/>
+      <!-- Col de l'utérus -->
+      <rect x="225" y="163" width="30" height="35" rx="4" fill="#f8b8d8" stroke="#d43a7a" stroke-width="2"/>
+      <!-- Vagin -->
+      <path d="M225,198 Q215,230 218,270 Q230,285 240,287 Q250,285 262,270 Q265,230 255,198Z" fill="#fce0ee" stroke="#d43a7a" stroke-width="2"/>
+
+      <!-- Numéros avec flèches -->
+      <!-- ① Ovaire gauche -->
+      <line x1="62" y1="55" x2="88" y2="70" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="50" y="52" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">①</text>
+      <!-- ② Trompe gauche -->
+      <line x1="138" y1="28" x2="155" y2="62" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="128" y="25" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">②</text>
+      <!-- ③ Utérus -->
+      <line x1="240" y1="20" x2="240" y2="44" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="230" y="17" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">③</text>
+      <!-- ④ Endomètre -->
+      <line x1="310" y1="105" x2="270" y2="110" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="313" y="108" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">④</text>
+      <!-- ⑤ Ovaire droit -->
+      <line x1="440" y1="55" x2="416" y2="70" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="443" y="52" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">⑤</text>
+      <!-- ⑥ Col utérus -->
+      <line x1="310" y1="175" x2="258" y2="178" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="313" y="178" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">⑥</text>
+      <!-- ⑦ Vagin -->
+      <line x1="310" y1="250" x2="265" y2="245" stroke="#c02060" stroke-width="1.5" marker-end="url(#a3)"/>
+      <text x="313" y="253" font-size="14" font-weight="800" fill="#c02060" font-family="Nunito">⑦</text>
+
+      <defs>
+        <marker id="a3" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+          <path d="M0,0 L0,6 L7,3 z" fill="#c02060"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">1</div><div class="q-text">Légende le schéma en identifiant les structures ① à ⑦. <em>(3,5 pts)</em></div></div>
+    <div class="aide">Les 7 structures à identifier sont : ovaire · trompe de Fallope (×2) · utérus · endomètre · col de l'utérus · vagin.</div>
+    <div class="legende-box">
+      <div class="legende-title">✏️ Légende</div>
+      <div class="leg-items">
+        <div class="leg-item"><div class="leg-num">①</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">②</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">③</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">④</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">⑤</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">⑥</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+        <div class="leg-item"><div class="leg-num">⑦</div><input class="leg-blank" type="text" placeholder="Nom de la structure …"></div>
+      </div>
+    </div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">2</div><div class="q-text">Indique sur le schéma (ou dans ta réponse) où se produit la fécondation, et où se produit la nidation. <em>(0,5 pt)</em></div></div>
+    <div class="rlabel">Réponse</div>
+    <div class="write s3" contenteditable="true" data-placeholder="La fécondation se produit dans la structure n°… (nom : …)&#10;La nidation se produit dans la structure n°… (nom : …)"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 10 -->
+
+<div class="exo-card">
+  <div class="exo-head eh4">
+    <div class="exo-emoji">📊</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 10</div>
+      <div class="exo-name">Graphique — Le cycle menstruel et ses hormones</div>
+      <div class="exo-pts">8 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="graph-wrap">
+  <div class="graph-head"><div class="graph-title">Évolution des taux d'œstrogènes et de progestérone au cours d'un cycle de 28 jours</div></div>
+  <div class="graph-body">
+    <svg viewBox="0 0 580 280" xmlns="http://www.w3.org/2000/svg">
+      <rect width="580" height="280" fill="#fffcfe"/>
+      <rect x="60" y="15" width="500" height="230" fill="#fff9fd" stroke="#eee" stroke-width="1"/>
+      <!-- Grille -->
+      <line x1="60" y1="130" x2="560" y2="130" stroke="#eee" stroke-dasharray="4,3" stroke-width="1"/>
+      <line x1="60" y1="60" x2="560" y2="60" stroke="#eee" stroke-dasharray="4,3" stroke-width="1"/>
+      <line x1="60" y1="200" x2="560" y2="200" stroke="#eee" stroke-dasharray="4,3" stroke-width="1"/>
+
+      <!-- Lignes jour 1, 14, 28 -->
+      <line x1="60" y1="15" x2="60" y2="245" stroke="#aaa" stroke-width="1.5"/>
+      <line x1="311" y1="15" x2="311" y2="245" stroke="#d43a7a" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <line x1="560" y1="15" x2="560" y2="245" stroke="#aaa" stroke-width="1.5"/>
+
+      <!-- Labels jours -->
+      <text x="60" y="258" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">Jour 1</text>
+      <text x="311" y="258" font-size="11" fill="#d43a7a" font-family="Nunito" text-anchor="middle" font-weight="700">Jour 14</text>
+      <text x="560" y="258" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">Jour 28</text>
+      <text x="185" y="270" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">Phase folliculaire</text>
+      <text x="435" y="270" font-size="11" fill="#555" font-family="Nunito" text-anchor="middle">Phase lutéale</text>
+
+      <!-- Axe X -->
+      <line x1="60" y1="245" x2="565" y2="245" stroke="#444" stroke-width="2" marker-end="url(#arr4)"/>
+      <!-- Axe Y -->
+      <line x1="60" y1="250" x2="60" y2="10" stroke="#444" stroke-width="2" marker-end="url(#arr4)"/>
+      <text x="10" y="145" font-size="10" fill="#333" font-family="Nunito" font-weight="700" transform="rotate(-90,10,145)">Taux hormonal (unités relatives)</text>
+
+      <!-- Courbe Œstrogènes (rose) — pic vers jour 12-13 -->
+      <polyline points="60,220 120,210 185,170 240,100 275,50 311,80 345,140 390,155 430,145 480,160 520,190 560,220"
+        fill="none" stroke="#d43a7a" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Courbe Progestérone (violet) — pic vers jour 20-22 -->
+      <polyline points="60,225 120,225 185,225 240,225 311,225 345,200 380,150 420,80 455,65 490,90 520,145 560,225"
+        fill="none" stroke="#8b3ab0" stroke-width="3" stroke-linejoin="round"/>
+
+      <!-- Ovulation label -->
+      <text x="311" y="11" font-size="10" fill="#d43a7a" font-family="Nunito" font-weight="700" text-anchor="middle">OVULATION</text>
+      <path d="M311,14 L311,22" stroke="#d43a7a" stroke-width="1.5" marker-end="url(#arr4r)"/>
+
+      <!-- Labels axe Y -->
+      <text x="52" y="225" font-size="10" fill="#555" font-family="Nunito" text-anchor="end">Bas</text>
+      <text x="52" y="130" font-size="10" fill="#555" font-family="Nunito" text-anchor="end">Moyen</text>
+      <text x="52" y="60" font-size="10" fill="#555" font-family="Nunito" text-anchor="end">Élevé</text>
+
+      <!-- Légende -->
+      <line x1="380" y1="30" x2="405" y2="30" stroke="#d43a7a" stroke-width="3"/>
+      <text x="410" y="34" font-size="11" fill="#d43a7a" font-family="Nunito" font-weight="700">Œstrogènes</text>
+      <line x1="480" y1="30" x2="505" y2="30" stroke="#8b3ab0" stroke-width="3"/>
+      <text x="510" y="34" font-size="11" fill="#8b3ab0" font-family="Nunito" font-weight="700">Progestérone</text>
+
+      <defs>
+        <marker id="arr4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+          <path d="M0,0 L0,6 L8,3 z" fill="#444"/>
+        </marker>
+        <marker id="arr4r" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+          <path d="M0,0 L0,6 L7,3 z" fill="#d43a7a"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">1</div><div class="q-text">Décris l'évolution du taux d'œstrogènes au cours des 28 jours du cycle. <em>(2 pts)</em></div></div>
+    <div class="aide">Décris phase par phase : phase folliculaire (j1→j14) puis phase lutéale (j14→j28). Utilise des termes précis : augmente, atteint un pic, diminue, reste bas, etc.</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Phase folliculaire (jours 1 à 14) : Le taux d'œstrogènes … jusqu'à atteindre un pic vers le jour …&#10;Autour du jour 14 (ovulation) : le taux …&#10;Phase lutéale (jours 14 à 28) : Le taux d'œstrogènes …&#10;En fin de cycle (vers le jour 28) : …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">2</div><div class="q-text">Que se passe-t-il au niveau de l'ovaire et de l'utérus au moment du pic d'œstrogènes (jour 14) ? <em>(2 pts)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Au niveau de l'ovaire (jour 14) : …&#10;Au niveau de l'utérus (jour 14) : les œstrogènes ont préparé … ce qui permet de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">3</div><div class="q-text">La progestérone augmente après le jour 14. Quel est son rôle ? Que se passe-t-il quand elle chute en fin de cycle (vers le jour 26–28) ? <em>(2 pts)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Après le jour 14, la progestérone augmente. Son rôle est de …&#10;Quand la progestérone chute vers le jour 28, la muqueuse utérine … c'est ce qu'on appelle …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">4</div><div class="q-text">Si une grossesse débute (fécondation), prévoir ce qui se passerait avec la progestérone. Justifie. <em>(2 pts)</em></div></div>
+    <div class="aide">Si une grossesse commence, faut-il que la muqueuse utérine reste en place ou qu'elle se détache ? Quel rôle joue la progestérone dans ce cas ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="En cas de grossesse, la progestérone … au lieu de chuter. Cela est nécessaire car …&#10;Cette progestérone est maintenue par … (organe formé après la fécondation).&#10;Sans ce maintien, …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 11 -->
+
+<div class="exo-card">
+  <div class="exo-head eh4">
+    <div class="exo-emoji">🏥</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 11</div>
+      <div class="exo-name">Cas clinique — Infertilité et traitement hormonal</div>
+      <div class="exo-pts">6 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document 7 — Cas clinique</div><div class="doc-title">Le cas de Mme L., 32 ans</div></div></div>
+  <div class="doc-body">
+    <p>Mme L., 32 ans, consulte un gynécologue car elle n'arrive pas à tomber enceinte après 18 mois d'essais. Des analyses sanguines révèlent un taux de <strong>FSH anormalement bas</strong> tout au long de son cycle, et une absence d'ovulation confirmée par échographie (pas de follicule mature visible dans les ovaires).</p>
+    <p style="margin-top:8px;">Le médecin propose un traitement par injections de <strong>FSH de synthèse</strong> (gonadotrophines), administrées quotidiennement pendant 10 jours. Le but est de stimuler la maturation des follicules ovariens. La patiente est surveillée par échographie et dosage hormonal quotidiens.</p>
+    <p style="margin-top:8px;">Après traitement, une follicule mature est observé. Une injection de <strong>hCG</strong> (hormone analogue à la LH) est alors administrée pour déclencher l'ovulation. La patiente tombe enceinte au troisième cycle de traitement.</p>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">1</div><div class="q-text">Explique, à partir du cas clinique, pourquoi un taux de FSH bas entraîne une absence d'ovulation. <em>(2 pts)</em></div></div>
+    <div class="aide">Retrouve le rôle de la FSH dans le cycle : elle stimule quoi dans l'ovaire ? Si cette étape ne se produit pas, que se passe-t-il ensuite ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="La FSH est normalement produite par … Son rôle est de …&#10;Si la FSH est trop basse, le follicule ovarien ne peut pas … donc …&#10;Sans follicule mature, il n'y a pas de … ni de libération de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">2</div><div class="q-text">Pourquoi le médecin injecte-t-il de la hCG (analogue à la LH) après la maturation du follicule, et non pas directement de la FSH supplémentaire ? <em>(2 pts)</em></div></div>
+    <div class="aide">Rappelle-toi les rôles distincts de FSH et LH dans le cycle. FSH → maturation. LH → quoi exactement ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="La FSH a permis de … Une fois cette étape réalisée, c'est la … qui est nécessaire pour …&#10;La hCG, analogue à la LH, provoque donc …&#10;Si on injectait encore de la FSH à ce stade, cela ne servirait à rien car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">3</div><div class="q-text">Ce traitement illustre-t-il le rôle essentiel des hormones dans la reproduction ? Rédige une conclusion générale. <em>(2 pts)</em></div></div>
+    <div class="rlabel">Conclusion rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Ce cas clinique illustre que les hormones sont … pour la reproduction car …&#10;En l'absence d'une seule hormone clé (ici la …), toute la chaîne … est perturbée.&#10;Cela montre que la reproduction repose sur une régulation hormonale … et …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 12 -->
+
+<div class="exo-card">
+  <div class="exo-head eh4">
+    <div class="exo-emoji">🔬</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 12</div>
+      <div class="exo-name">Document — Production des gamètes mâles et comparaison</div>
+      <div class="exo-pts">6 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document A</div><div class="doc-title">La spermatogenèse</div></div></div>
+  <div class="doc-body">
+    <p>La <strong>spermatogenèse</strong> est le processus de production des spermatozoïdes dans les <strong>testicules</strong>. Elle commence à la <strong>puberté</strong> et se poursuit tout au long de la vie chez l'homme (contrairement à la femme dont le stock d'ovules est fixé dès la naissance).</p>
+    <p style="margin-top:8px;">Les spermatozoïdes sont produits dans les <strong>tubes séminifères</strong> (tubules présents dans les testicules). Un homme adulte produit environ <strong>300 millions de spermatozoïdes par jour</strong>. Chaque spermatozoïde contient 23 chromosomes (moitié du patrimoine génétique).</p>
+    <p style="margin-top:8px;">Le spermatozoïde est constitué de :</p>
+    <p>• Une <strong>tête</strong> : contient le noyau avec l'ADN, coiffée de l'acrosome (enzymes pour pénétrer l'ovule)</p>
+    <p>• Une <strong>pièce intermédiaire</strong> : riche en mitochondries (pour produire l'énergie nécessaire au déplacement)</p>
+    <p>• Un <strong>flagelle</strong> (queue) : permet le déplacement par mouvements de fouet</p>
+    <p style="margin-top:8px;">La production de spermatozoïdes est stimulée par la <strong>testostérone</strong> (produite par les testicules) et régulée par les hormones FSH et LH de l'hypophyse.</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document B</div><div class="doc-title">Comparaison ovule / spermatozoïde</div></div></div>
+  <div class="doc-body" style="padding:12px 18px;">
+    <table class="tableau">
+      <tr>
+        <th>Caractéristique</th>
+        <th>Ovule ♀</th>
+        <th>Spermatozoïde ♂</th>
+      </tr>
+      <tr><td class="left">Taille</td><td>~120 μm (visible à l'œil nu)</td><td>~60 μm de long (+ flagelle)</td></tr>
+      <tr><td class="left">Mobilité</td><td>Immobile (transporté par les cils des trompes)</td><td>Mobile grâce au flagelle</td></tr>
+      <tr><td class="left">Nombre produit</td><td>1 par cycle (~400–500 dans une vie)</td><td>~300 millions par jour</td></tr>
+      <tr><td class="left">Durée de vie</td><td>12 à 24 heures</td><td>2 à 5 jours dans les voies génitales féminines</td></tr>
+      <tr><td class="left">Nombre de chromosomes</td><td>23</td><td>23</td></tr>
+      <tr><td class="left">Réserves</td><td>Riches en nutriments (cytoplasme volumineux)</td><td>Très peu de cytoplasme, noyau + mitochondries + flagelle</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">1</div><div class="q-text">À partir du document A, explique en quoi la structure du spermatozoïde est adaptée à sa fonction. Utilise les 3 parties (tête, pièce intermédiaire, flagelle). <em>(2 pts)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="La tête du spermatozoïde contient … ce qui lui permet de … L'acrosome contient des enzymes pour …&#10;La pièce intermédiaire est riche en … ce qui est indispensable pour … car le spermatozoïde doit nager …&#10;Le flagelle permet … par …&#10;Ainsi, chaque partie du spermatozoïde est adaptée à sa fonction de …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">2</div><div class="q-text">À partir du document B, cite <strong>deux différences</strong> majeures entre l'ovule et le spermatozoïde, et explique en quoi ces différences sont cohérentes avec leur rôle respectif dans la fécondation. <em>(2 pts)</em></div></div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Différence 1 — Mobilité : le spermatozoïde est … alors que l'ovule est … Cela est cohérent car c'est le spermatozoïde qui doit parcourir … pour rejoindre l'ovule dans …&#10;Différence 2 — Nombre produit : l'ovule est produit à raison de … par cycle, tandis que … Le grand nombre de spermatozoïdes compense …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">3</div><div class="q-text">Les deux gamètes (ovule et spermatozoïde) contiennent chacun 23 chromosomes. Combien de chromosomes le zygote contiendra-t-il après la fécondation ? Quel est l'intérêt de cette réduction de moitié du nombre de chromosomes dans chaque gamète ? <em>(2 pts)</em></div></div>
+    <div class="aide">Chez l'espèce humaine, toutes les cellules du corps contiennent 46 chromosomes. Si les gamètes contenaient 46 chromosomes chacun, que se passerait-il au moment de la fécondation ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="Après la fécondation, le zygote contiendra … + … = … chromosomes.&#10;L'intérêt de cette réduction de moitié est de maintenir le nombre de chromosomes stable d'une génération à l'autre. Si les gamètes contenaient 46 chromosomes, le zygote en aurait … ce qui serait …&#10;Ainsi, chaque gamète apporte … du patrimoine génétique, et le zygote reçoit … de la mère et … du père."></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- EXO 13 -->
+
+<div class="exo-card">
+  <div class="exo-head eh4">
+    <div class="exo-emoji">💊</div>
+    <div class="exo-meta">
+      <div class="exo-badge">Exercice 13</div>
+      <div class="exo-name">Synthèse — Contraception et contrôle hormonal</div>
+      <div class="exo-pts">7 points</div>
+    </div>
+  </div>
+  <div class="exo-body">
+
+```
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document A</div><div class="doc-title">La pilule contraceptive combinée — mécanisme d'action</div></div></div>
+  <div class="doc-body">
+    <p>La pilule contraceptive combinée contient des <strong>œstrogènes de synthèse</strong> et de la <strong>progestérone de synthèse</strong> (progestatifs). Elle agit selon plusieurs mécanismes :</p>
+    <p style="margin-top:8px;">① <strong>Blocage de l'ovulation</strong> : les hormones synthétiques maintenues à un taux constant dans le sang suppriment la production de FSH et de LH par l'hypophyse. Sans pic de LH, il n'y a pas d'ovulation.</p>
+    <p>② <strong>Épaississement de la glaire cervicale</strong> : la progestérone synthétique rend le mucus du col de l'utérus plus épais, ce qui empêche les spermatozoïdes de progresser vers l'utérus.</p>
+    <p>③ <strong>Modification de l'endomètre</strong> : la muqueuse utérine est moins propice à l'implantation d'un éventuel embryon.</p>
+  </div>
+</div>
+
+<div class="doc-wrap">
+  <div class="doc-head"><div><div class="doc-label">Document B</div><div class="doc-title">Comparaison de différents moyens de contraception</div></div></div>
+  <div class="doc-body" style="padding:12px 18px;">
+    <table class="tableau">
+      <tr>
+        <th>Méthode</th>
+        <th>Mécanisme principal</th>
+        <th>Indice de Pearl*</th>
+        <th>Type d'action</th>
+      </tr>
+      <tr><td class="left">Pilule combinée</td><td class="left">Blocage ovulation + mucus</td><td>0,3</td><td class="left">Hormonale</td></tr>
+      <tr><td class="left">Préservatif masculin</td><td class="left">Barrière physique</td><td>2–12</td><td class="left">Mécanique</td></tr>
+      <tr><td class="left">DIU hormonal (stérilet)</td><td class="left">Mucus + endomètre</td><td>0,1–0,2</td><td class="left">Hormonale + mécanique</td></tr>
+      <tr><td class="left">Implant contraceptif</td><td class="left">Blocage ovulation</td><td>0,05</td><td class="left">Hormonale</td></tr>
+      <tr><td class="left">Méthode naturelle (température)</td><td class="left">Abstinence périodique</td><td>2–20</td><td class="left">Comportementale</td></tr>
+    </table>
+    <p style="font-size:11px;color:var(--muted);margin-top:6px;">*Indice de Pearl : nombre de grossesses non désirées pour 100 femmes utilisant la méthode pendant 1 an. Plus il est proche de 0, plus la méthode est efficace.</p>
+  </div>
+  <div class="doc-source">D'après HAS (Haute Autorité de Santé), Contraception, recommandations, 2019.</div>
+</div>
+
+<div class="questions-wrap">
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">1</div><div class="q-text">À partir du document A, explique pourquoi la pilule combinée empêche l'ovulation. En quoi cela repose-t-il sur la connaissance du cycle hormonal ? <em>(2 pts)</em></div></div>
+    <div class="aide">Rappelle le rôle de la FSH et du pic de LH dans le déclenchement de l'ovulation. Comment la pilule perturbe-t-elle ce mécanisme ?</div>
+    <div class="rlabel">Réponse rédigée</div>
+    <div class="write l" contenteditable="true" data-placeholder="Normalement, l'ovulation est déclenchée par … La pilule combinée contient des … et … synthétiques qui maintiennent un taux hormonal … dans le sang.&#10;Ces hormones synthétiques envoient un signal à l'hypophyse qui interprète cela comme … L'hypophyse cesse donc de produire … et …&#10;Sans pic de …, l'ovulation n'a pas lieu. Ce mécanisme repose sur la connaissance du cycle car …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">2</div><div class="q-text">La pilule agit selon 3 mécanismes (document A). Lequel te semble le plus efficace pour empêcher une grossesse ? Justifie en t'appuyant sur la biologie de la reproduction. <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Argumentation</div>
+    <div class="write m" contenteditable="true" data-placeholder="Le mécanisme le plus efficace me semble être … car il agit à la source du problème, c'est-à-dire …&#10;En effet, si … n'a pas lieu, alors …, ce qui rend la grossesse impossible quelle que soit la suite.&#10;Les mécanismes ② et ③ constituent des sécurités supplémentaires au cas où …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">3</div><div class="q-text">À partir du document B, compare l'efficacité du préservatif et de l'implant contraceptif. Comment expliques-tu cette différence ? <em>(1,5 pt)</em></div></div>
+    <div class="rlabel">Comparaison rédigée</div>
+    <div class="write m" contenteditable="true" data-placeholder="L'implant contraceptif a un indice de Pearl de … contre … pour le préservatif. L'implant est donc … fois plus efficace.&#10;Cette différence s'explique par : l'implant agit de façon … (permanente, 24h/24) en …, tandis que le préservatif dépend de … et peut …&#10;Cependant, le préservatif présente un avantage que l'implant n'a pas : …"></div>
+  </div>
+  <div class="qdiv"></div>
+  <div class="question">
+    <div class="q-line"><div class="q-num q4c">4</div><div class="q-text">À partir de l'ensemble des documents, explique en quoi la contraception hormonale est une application directe des connaissances sur le fonctionnement du cycle menstruel. <em>(2 pts — bilan de synthèse)</em></div></div>
+    <div class="rlabel">Bilan de synthèse</div>
+    <div class="write l" contenteditable="true" data-placeholder="La contraception hormonale est une application directe de la biologie du cycle car elle utilise les mêmes … que le corps utilise naturellement, mais de façon …&#10;En comprenant que l'ovulation est déclenchée par … (exos 10 et 11), les chercheurs ont pu concevoir des médicaments qui …&#10;Ainsi, la maîtrise de la reproduction humaine repose entièrement sur la connaissance des mécanismes …&#10;Cet exemple montre que les sciences du vivant ont des applications concrètes dans …"></div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- BRAVO -->
+
+<div class="bravo">
+  <span class="btop">🎀</span>
+  <h2>C'est fini, Anaëlle !</h2>
+  <p>Tu viens de réaliser des exercices dignes d'un vrai cours de seconde :<br>
+  analyse de documents, lecture de graphiques, cas clinique, schémas…<br>
+  <strong>C'est exactement ce niveau-là qui est attendu au lycée. Et tu l'as fait. 💖🌸</strong></p>
+</div>
+
+</body>
+</html>
